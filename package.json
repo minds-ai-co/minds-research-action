@@ -1,9 +1,9 @@
 {
   "name": "minds-research-action",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
-  "description": "A dependency-free GitHub Action for reviewable Minds research workflows.",
+  "description": "A dependency-free GitHub Action for reviewable Minds audience simulations.",
   "engines": {
     "node": ">=24"
   },
