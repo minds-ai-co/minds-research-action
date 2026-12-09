@@ -1,6 +1,6 @@
 # Minds Research Review for GitHub Actions
 
-Run reviewable synthetic market research from a GitHub workflow with the hosted
+Run reviewable audience simulations from a GitHub workflow with the hosted
 [Minds MCP server](https://getminds.ai/mcp/setup).
 
 The action can:
@@ -108,7 +108,7 @@ details:
 
 ## Scope
 
-Minds provides early, directional synthetic research. It does not replace
+Minds provides early, directional audience simulation results. It does not replace
 representative human fieldwork for high-stakes decisions. Review disagreement,
 limitations, and evidence before acting on a result.
 
