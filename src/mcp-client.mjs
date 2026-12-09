@@ -73,7 +73,7 @@ export class McpClient {
     const result = await this.request("initialize", {
       protocolVersion: "2025-06-18",
       capabilities: {},
-      clientInfo: { name: "minds-research-action", version: "1.0.0" },
+      clientInfo: { name: "minds-research-action", version: "1.0.1" },
     });
     if (!this.sessionId)
       throw new Error("MCP initialize response did not include Mcp-Session-Id");
